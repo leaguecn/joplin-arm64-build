@@ -79,8 +79,8 @@ tencent/hy3-free
 + [v3.5.13(arm64)](https://cumteducn-my.sharepoint.com/:f:/g/personal/liguinan_cumt_edu_cn/IgBuvhnf1id3Q4jxJlcWHGSDAXgQVdGmMIrwqqDQONHu5xI?e=9b4Q8g), 2026/03/05, afternoon, build os: ubuntu 22.04.3(termux deploy)
 + [v3.6.3(arm64)](https://cumteducn-my.sharepoint.com/:f:/g/personal/liguinan_cumt_edu_cn/IgAaA1uOies4TJNhn1GhRV3iAc9PyLyMT-qEE2tTeaXhIaM?e=DfYjpl), 2026/03/08, morning, build os: ubuntu 22.04.3(termux deploy)
 + [v3.6.8(arm64)](https://cumteducn-my.sharepoint.com/:f:/g/personal/liguinan_cumt_edu_cn/IgCOwcLwtDYNS5U_WqpW4VhmAcUwxXu-h-ChM-KYXae9hrI?e=vUTp9V), 2026/04/13, night, build os:  ubuntu 20.04(termux deploy)
-+ [v3.7.14(arm64)](https://cumteducn-my.sharepoint.com/:f:/g/personal/liguinan_cumt_edu_cn/IgDPIa50dIdTSYulkqYavyaUAbc6cuIGtdeYw7Ffcd57j0o?e=fLLoPY), 202/09/06, p.m., build os: ubuntu 20.04(termux deploy)
-
++ [v3.7.14(arm64)](https://cumteducn-my.sharepoint.com/:f:/g/personal/liguinan_cumt_edu_cn/IgDPIa50dIdTSYulkqYavyaUAbc6cuIGtdeYw7Ffcd57j0o?e=fLLoPY), 2026/09/06, p.m., build os: ubuntu 20.04(termux deploy)
++ [v3.8.4(arm64)](https://cumteducn-my.sharepoint.com/:f:/g/personal/liguinan_cumt_edu_cn/IgBZAMmEtcL9Qq8HogNulWPxARUFoHY_ldaM1O6QORi7BUE?e=4AI0Es), 2026/12/18, build os: ubuntu 20.04(termux deploy)
 
 * * *
 
